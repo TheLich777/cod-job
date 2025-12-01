@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web form</title>
+    <style>
+        .center-box {
+            width: 402px;
+            margin: 0 auto;
+        }
+    </style>
+
+</head>
+<body>
+    <h2 attribute: align="center">แบบสอบถาม</h2>
+    <hr>
+    <div class="center-box" >
+    <form style="background-color: rgba(255, 228, 196, 0.904);"
+    action="https://github.com/TheLich777/week02" method="post" >
+    <b>ข้อมูลผู้กรอกแบบสอบถาม</b><br>
+    <b>ชื่อ-นามสกุล</b>&nbsp;
+    <input type="text" name="name" size="40" maxlength="50"><br>
+    <b>รหัสนักศึกษา</b>
+    <input type="text" name="student_id" size="40" maxlength="50"><br>
+    <b>เพศ</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="radio" name="gender" value="male"> ชาย
+    <input type="radio" name="gender" value="female"> หญิง <br>
+    <div style="display: flex; align-items: center; gap: 20px;">
+    <b>สังกัดคณะ</b>
+    <select multiple size="10" name="สังกัดคณะ">
+        <option value="คณะวิทยาศาสตร์">คณะวิทยาศาสตร์</option>
+        <option value="คณะวิศวกรรมศาสตร์">คณะวิศวกรรมศาสตร์</option>
+        <option value="คณะครุศาสตร์">คณะครุศาสตร์</option>
+        <option value="คณะมนุษยศาสตร์และสังคมศาสตร์">คณะมนุษยศาสตร์และสังคมศาสตร์</option>
+        <option value="คณะบริหารธุรกิจ">คณะบริหารธุรกิจ</option>
+        <option value="ชีววิทยา">ชีววิทยา</option>
+        <option value="ฟิสิกส์">ฟิสิกส์</option>
+        <option value="เคมี">เคมี</option>
+        <option value="คณิตศาสตร์">คณิตศาสตร์</option>
+        <option value="วิทยาศาสตร์ทั่วไป">วิทยาศาสตร์ทั่วไป</option>
+    </select>
+
+</div>
+    <b>แม่สีที่ชื่นชอบ</b><br>
+    <input type="checkbox" name="color1" value="red"> สีแดง
+    <input type="checkbox" name="color2" value="green"> สีเขียว
+    <input type="checkbox" name="color3" value="blue"> สีน้ำเงิน<br><br>
+    <b>ผลไม้ที่ชื่นชอบ</b><br>
+    <input type="checkbox" name="fruit1" value="mango"> มะม่วง
+    <input type="checkbox" name="fruit2" value="banana"> กล้วย
+    <input type="checkbox" name="fruit3" value="apple"> แอปเปิ้ล<br>
+    <input type="checkbox" name="fruit4" value="grape"> องุ่น
+    <input type="checkbox" name="fruit5" value="pineapple"> สับปะรด
+    <input type="checkbox" name="fruit6" value="watermelon"> แตงโม<br><br>
+    <b>อาหารที่ชื่นชอบ</b><br>
+    <input type="checkbox"name="food1" value="sushi"> ซูชิ
+    <input type="checkbox"name="food2" value="ramen"> ราเมง
+    <input type="checkbox"name="food3" value="pizza"> พิซซ่า<br>
+    <input type="checkbox"name="food4" value="hamburger"> แฮมเบอร์เกอร์
+    <input type="checkbox"name="food5" value="spaghetti"> สปาเก็ตตี้
+    <input type="checkbox"name="food6" value="salad"> สลัด
+    <br><br>
+    <div attribute: align="center"><input  type="submit" value="บันทึก"></div>
+    <br>
+    </form>
+    <u><i>by Ittiphat Phusa</i></u>
+    </div>
+   
+</body>
+</html>

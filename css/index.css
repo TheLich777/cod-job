@@ -1,0 +1,32 @@
+h4 {
+    
+    color: #ff0000;
+    
+}
+p {
+    
+    
+    color: #ffffff;
+    font-size: 20px;
+    background-color: #000000;
+    border: #000000 2px solid;
+    display: inline-block;
+    border-radius: 10px;
+   
+}
+.heading3 {
+    
+    color: #0040ff;
+    display: inline-block;
+    border: #ff0000 2px solid;
+    background-color: yellow;
+
+    
+}
+#heading6 {
+    color: #ff0000;
+    display: inline-block;
+    top: 20px;
+    border: #0040ff 2px solid;
+    background-color: aqua;
+}
